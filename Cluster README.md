@@ -30,3 +30,4 @@ Bitte prüft Übersetzungen und teilt Verbesserungen.
 ## Lizenz
 Software: Apache-2.0  
 Dokumentation/Design: CC BY-SA 4.0
+
